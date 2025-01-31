@@ -89,7 +89,7 @@ The handheld gaming device allows users to enjoy their favorite retro games from
    - Verify the ROM files are in the correct format and directory.
    - Update the emulator software if necessary.
 
-For further support, visit the [[Issues](https://chatgpt.com/issues)](../issues) page.
+
 
 
 
@@ -98,10 +98,3 @@ We welcome contributions to improve this project! To contribute:
 1. Fork the repository.
 2. Create a new branch for your feature or bugfix.
 3. Submit a pull request with a detailed description.
-
-For detailed guidelines, see the [[Contributing Guide](https://chatgpt.com/CONTRIBUTING.md)](../CONTRIBUTING.md).
-
-
-
-## License
-This project is licensed under the MIT License. See the [[LICENSE](https://chatgpt.com/LICENSE)](../LICENSE) file for more details.
