@@ -2,7 +2,7 @@
 
 Welcome to the official GitHub wiki for the Handheld Gaming Device! This project brings retro gaming and modern functionality together in a compact, portable design. Powered by the Banana Pi M2 Zero single-board computer, this device supports retro gaming, serves as a mini-computer running Raspbian, and functions as a smart TV stick.
 
-
+![](https://github.com/kshitij9292/lampone/blob/main/614fab3c-0d94-46e3-bd91-7222000b7419.PNG?raw=true)
 
 ## Introduction
 The handheld gaming device allows users to enjoy their favorite retro games from NES, GBC, GBA, NDS, and PS1 platforms. Additionally, it is capable of functioning as a mini-computer and smart TV stick, offering versatility for gaming, productivity, and media streaming.
